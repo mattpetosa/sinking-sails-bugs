@@ -1,0 +1,14 @@
+name: Idea
+description: Something you would like to see in the game
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would be fun about it?

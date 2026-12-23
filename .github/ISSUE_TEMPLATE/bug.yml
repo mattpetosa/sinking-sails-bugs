@@ -1,0 +1,26 @@
+name: Bug
+description: Something went wrong in the game
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      placeholder: My ship sailed up a palm tree and stayed there.
+    validations:
+      required: true
+  - type: textarea
+    id: doing
+    attributes:
+      label: What were you doing just before?
+      placeholder: On foot on an island, digging at the red X, with two friends and a bot around.
+  - type: input
+    id: build
+    attributes:
+      label: Build and line
+      description: The small print in the bottom left corner of the game. The bug button there fills it in.
+  - type: textarea
+    id: more
+    attributes:
+      label: A picture, or more about it
+      description: Drag a screenshot in here. If it is about how it looks or runs, your graphics card and browser help as well.
