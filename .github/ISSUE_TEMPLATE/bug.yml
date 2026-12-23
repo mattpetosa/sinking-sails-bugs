@@ -20,6 +20,12 @@ body:
       label: Build and line
       description: The small print in the bottom left corner of the game. The bug button there fills it in.
   - type: textarea
+    id: log
+    attributes:
+      label: The game's log
+      description: What happened on your page, without names. The bug button in the game fills it in; or drag the file from Esc, Report, Save the log into the last field.
+      render: text
+  - type: textarea
     id: more
     attributes:
       label: A picture, or more about it
